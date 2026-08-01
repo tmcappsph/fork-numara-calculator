@@ -33,7 +33,7 @@
     "electron": "^42.5.0",
     "electron-builder": "^26.15.3",
     "esbuild": "^0.28.1",
-    "eslint": "^10.5.0",
+    "eslint": "^10.8.0",
     "fs-extra": "^11.3.5",
     "function-plot": "^1.25.4",
     "globals": "^17.7.0",
