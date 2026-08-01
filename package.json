@@ -34,7 +34,7 @@
     "electron-builder": "^26.15.3",
     "esbuild": "^0.28.1",
     "eslint": "^10.5.0",
-    "fs-extra": "^11.3.5",
+    "fs-extra": "^11.4.0",
     "function-plot": "^1.25.4",
     "globals": "^17.7.0",
     "lucide": "^1.21.0",
